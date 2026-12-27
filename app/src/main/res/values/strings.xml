@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">Snapmap</string>
+
+    <string name="action_retry">Try again</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_close">Close</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_hide_password">Hide password</string>
+
+    <string name="search_hint">Search places</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_my_location">Show my location</string>
+    <string name="filter_all">All</string>
+    <string name="list_near_you">Near you</string>
+    <string name="list_in_area">In this area</string>
+    <string name="list_results_for">Results for “%1$s”</string>
+    <string name="mode_near_you">Near you</string>
+    <string name="mode_this_area">This area</string>
+    <string name="empty_search_title">No places match “%1$s”</string>
+    <string name="empty_search_body">Check the spelling or try another category.</string>
+    <string name="empty_nearby_title">No places within 25 km yet</string>
+    <string name="empty_add_hint">Be the first: long-press the map to add a place.</string>
+    <string name="empty_area_title">No places in this area</string>
+    <string name="empty_area_body">Zoom out or move the map to find more.</string>
+    <string name="location_unavailable">Couldn\'t get your location. Check that location is turned on.</string>
+    <string name="map_load_failed">The map couldn\'t load. Check your connection.</string>
+    <string name="poi_added_by">Added by %1$s</string>
+    <string name="poi_no_photos">No photos yet</string>
+    <plurals name="place_count">
+        <item quantity="one">%d place</item>
+        <item quantity="other">%d places</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="one">%d photo</item>
+        <item quantity="other">%d photos</item>
+    </plurals>
+
+    <string name="action_view_place">View place</string>
+    <string name="poi_photos_title">Photos</string>
+    <string name="poi_add_photos">Add photos</string>
+    <string name="poi_empty_photos_body">Be the first to share a photo of this place.</string>
+    <string name="photos_load_failed">Photos couldn\'t load.</string>
+    <string name="viewer_counter">%1$d / %2$d</string>
+    <string name="cd_photo">Photo %1$d of %2$d</string>
+    <string name="author_unknown">Someone</string>
+
+    <string name="action_log_out">Log out</string>
+    <string name="action_not_now">Not now</string>
+    <string name="login_title">Log in</string>
+    <string name="login_subtitle">Log in to add places and share photos.</string>
+    <string name="login_action">Log in</string>
+    <string name="login_no_account">New to Snapmap?</string>
+    <string name="register_title">Create account</string>
+    <string name="register_subtitle">Join Snapmap to add places and share your photos.</string>
+    <string name="register_action">Create account</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="field_display_name">Display name</string>
+    <string name="field_email">Email</string>
+    <string name="field_password">Password</string>
+    <string name="field_confirm_password">Confirm password</string>
+    <string name="password_hint">At least %1$d characters</string>
+    <string name="auth_error_email_required">Enter your email.</string>
+    <string name="auth_error_email_invalid">Enter a valid email, like name@example.com.</string>
+    <string name="auth_error_password_required">Enter your password.</string>
+    <string name="auth_error_password_short">Use at least %1$d characters.</string>
+    <string name="auth_error_password_mismatch">Passwords don\'t match.</string>
+    <string name="auth_error_name_required">Enter a display name.</string>
+    <string name="auth_error_name_long">Use %1$d characters or fewer.</string>
+    <string name="onboarding_title">Welcome to Snapmap</string>
+    <string name="onboarding_body">Find photogenic spots near you and share your own.</string>
+    <string name="onboarding_feature_discover_title">Discover places</string>
+    <string name="onboarding_feature_discover_body">Browse the map, search by name and filter by category.</string>
+    <string name="onboarding_feature_add_title">Add a place</string>
+    <string name="onboarding_feature_add_body">Long-press the map to drop a pin on a spot others should see.</string>
+    <string name="onboarding_feature_share_title">Share photos</string>
+    <string name="onboarding_feature_share_body">Upload up to 10 photos to any place, with a caption.</string>
+    <string name="onboarding_name_label">What should we call you?</string>
+    <string name="onboarding_name_hint">Shown next to your places and photos.</string>
+    <string name="onboarding_action">Get started</string>
+    <string name="gate_title">Log in to continue</string>
+    <string name="gate_add_place">You need an account to add places to the map.</string>
+    <string name="gate_add_photos">You need an account to share photos.</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit profile</string>
+    <string name="profile_upload_post">Upload post</string>
+    <string name="profile_your_posts">Your posts</string>
+    <string name="profile_no_posts_title">No posts yet</string>
+    <string name="profile_no_posts_body">Open a place and tap Add photos, or use Upload post.</string>
+    <string name="profile_posts_failed">Your posts couldn\'t load.</string>
+    <string name="cd_more_options">More options</string>
+    <string name="logout_confirm_title">Log out?</string>
+    <string name="logout_confirm_body">You can still browse the map. Log in again to add places or photos.</string>
+    <string name="edit_profile_title">Edit profile</string>
+    <string name="edit_profile_change_photo">Change photo</string>
+    <string name="field_bio">Bio</string>
+    <plurals name="post_count">
+        <item quantity="one">%d post</item>
+        <item quantity="other">%d posts</item>
+    </plurals>
+
+    <string name="create_poi_title">New place</string>
+    <string name="create_poi_location">Pinned location</string>
+    <string name="create_poi_field_title">Name</string>
+    <string name="create_poi_field_category">Category</string>
+    <string name="create_poi_field_description">Description (optional)</string>
+    <string name="create_poi_action">Add place</string>
+    <string name="create_poi_categories_failed">Categories couldn\'t load. Tap to try again.</string>
+    <string name="create_poi_error_title_required">Give the place a name.</string>
+    <string name="create_poi_error_title_short">Use at least %1$d characters.</string>
+    <string name="create_poi_error_title_long">Use %2$d characters or fewer.</string>
+    <string name="create_poi_error_category">Choose a category.</string>
+
+    <string name="upload_title">New post</string>
+    <string name="upload_section_place">Place</string>
+    <string name="upload_section_photos">Photos (%1$d / %2$d)</string>
+    <string name="upload_field_caption">Caption (optional)</string>
+    <string name="upload_action">Post</string>
+    <string name="upload_add_photos">Add</string>
+    <string name="upload_remove_photo">Remove photo</string>
+    <string name="upload_change_place">Change</string>
+    <string name="upload_place_search">Search places</string>
+    <string name="upload_place_hint">Search for the place where you took the photos.</string>
+    <string name="upload_place_none">No places match. Check the spelling.</string>
+    <string name="upload_place_new_hint">Not listed? Long-press the map to add a new place first.</string>
+    <string name="upload_error_place">Choose a place for this post.</string>
+    <string name="upload_error_no_photos">Add at least one photo.</string>
+    <string name="upload_notice_limit">A post can have up to %1$d photos. Extra photos were left out.</string>
+    <string name="upload_progress_preparing">Preparing photo %1$d of %2$d…</string>
+    <string name="upload_progress_sending">Uploading: %1$d of %2$d photos</string>
+    <string name="upload_done">Posted</string>
+
+    <string name="report_place">Report place</string>
+    <string name="report_post">Report post</string>
+    <string name="report_body">Why are you reporting this?</string>
+    <string name="report_reason_inappropriate">Inappropriate content</string>
+    <string name="report_reason_spam">Spam or advertising</string>
+    <string name="report_reason_wrong">Wrong location or details</string>
+    <string name="report_reason_other">Something else</string>
+    <string name="report_details_optional">More details (optional)</string>
+    <string name="report_details_required">Tell us what\'s wrong</string>
+    <string name="report_send">Send report</string>
+    <string name="report_sent">Thanks. We\'ll review your report.</string>
+    <string name="gate_report">You need an account to report content.</string>
+
+    <string name="error_network">No internet connection. Check your connection and try again.</string>
+    <string name="error_not_configured">Snapmap is not connected to its server yet. Add the Supabase keys to local.properties.</string>
+    <string name="error_session_expired">Your session has expired. Please log in again.</string>
+    <string name="error_invalid_credentials">Incorrect email or password.</string>
+    <string name="error_email_taken">An account with this email already exists.</string>
+    <string name="error_weak_password">That password is too weak. Use at least 8 characters with letters and numbers.</string>
+    <string name="error_email_not_confirmed">Please confirm your email address, then log in.</string>
+    <string name="error_permission_denied">You don\'t have permission to do that.</string>
+    <string name="error_not_found">That item no longer exists.</string>
+    <string name="error_file_too_large">That photo is too large. Choose one under 20 MB.</string>
+    <string name="error_unsupported_file">That file isn\'t a supported image. Use JPEG, PNG, WebP or HEIC.</string>
+    <string name="error_rate_limited">Too many attempts. Wait a minute and try again.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+</resources>
